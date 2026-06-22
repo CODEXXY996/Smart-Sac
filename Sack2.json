@@ -1,0 +1,44 @@
+{
+  "sacks": [
+    {
+      "warehouse_id": 1,
+      "sack_id": "WH1-S1",
+      "grain": {
+        "type": "Boiled Rice",
+        "category": "Rice"
+      },
+      "quantity_kg": 120,
+      "sensors": {
+        "moisture_percent": 12,
+        "temperature_c": 26.5,
+        "battery_percent": 90,
+        "tamper_alert": false
+      },
+      "quality": {
+        "spoilage_risk": "Low",
+        "condition": "Good"
+      },
+      "inspection_history": []
+    },
+    {
+      "warehouse_id": 1,
+      "sack_id": "WH1-S2",
+      "grain": {
+        "type": "Matta Rice",
+        "category": "Rice"
+      },
+      "quantity_kg": 95,
+      "sensors": {
+        "moisture_percent": 15,
+        "temperature_c": 28.2,
+        "battery_percent": 72,
+        "tamper_alert": false
+      },
+      "quality": {
+        "spoilage_risk": "Medium",
+        "condition": "Edible"
+      },
+      "inspection_history": []
+    }
+  ]
+}
